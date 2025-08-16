@@ -1,0 +1,1 @@
+# Obsidian-TypeScale-Plugin
